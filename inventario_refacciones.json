@@ -1,0 +1,758 @@
+{
+    "RC-BLN-016": {
+        "nombre": "Bloque Largo Negro 1x6",
+        "descripcion": "Bloque alargado de una sola fila de pivotes; se usa para construir los tramos rectos del casco estructural.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "1-1-1-1",
+        "foto": "https://images.brickset.com/parts/images/300926.jpg"
+    },
+    "RC-BRN-024": {
+        "nombre": "Bloque Rectangular Negro 2x4",
+        "descripcion": "El ladrillo clásico y robusto de doble fila; ideal para el volumen interior y soporte estructural.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "1-1-1-2",
+        "foto": "https://images.brickset.com/parts/images/300126.jpg"
+    },
+    "RC-BLN-018": {
+        "nombre": "Bloque Largo Negro 1x8",
+        "descripcion": "Uno de los bloques más largos de una hilera; clave para dar rigidez y unir grandes secciones.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "1-1-1-3",
+        "foto": "https://images.brickset.com/parts/images/300826.jpg"
+    },
+    "RC-BRR-028": {
+        "nombre": "Bloque Rectangular Rojo 2x8",
+        "descripcion": "Pieza de gran tamaño y doble fila; sirve como base sólida para armar la quilla y la zona inferior.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-1-2-4",
+        "foto": "https://images.brickset.com/parts/images/300721.jpg"
+    },
+    "RC-BCG-011": {
+        "nombre": "Bloque Cuadrado Gris 1x1",
+        "descripcion": "El cubo más pequeño en color gris; se usa para detalles mecánicos mínimos o rellenos.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "1-1-2-5",
+        "foto": "https://images.brickset.com/parts/images/300584.jpg"
+    },
+    "RFR-BCA-022": {
+        "nombre": "Bloque Cuadrado Azul 2x2",
+        "descripcion": "Bloque de soporte interno o pieza base para simular el fondo oceánico profundo.",
+        "categoria": "Refacciones reparables",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-1-74",
+        "foto": "https://images.brickset.com/parts/images/300323.jpg"
+    },
+    "RFR-BRD-023": {
+        "nombre": "Bloque Rectangular Dorado 2x3",
+        "descripcion": "Bloque grueso de color oro metálico; ideal para moldear las hélices o detalles de lujo.",
+        "categoria": "Refacciones reparables",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "4-9-2-75",
+        "foto": "https://images.brickset.com/parts/images/300228.jpg"
+    },
+    "EPP-JPT-023": {
+        "nombre": "Gafas Protectoras Transparentes",
+        "descripcion": "EPP de policarbonato; protege la vista contra partículas o accidentes durante el manejo de materiales.",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-78",
+        "foto": "https://images.brickset.com/parts/images/381301.jpg"
+    },
+    "EPP-CPA-005": {
+        "nombre": "Casco Protección Amarillo",
+        "descripcion": "Equipo de seguridad industrial para proteger la cabeza contra impactos en el área de trabajo.",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-79",
+        "foto": "https://images.brickset.com/parts/images/383324.jpg"
+    },
+    "RC-BRB-028": {
+        "nombre": "Bloque Rectangular Blanco 2x8",
+        "descripcion": "Bloque grande y ancho; esencial para estructurar los techos principales y los niveles de los camarotes superiores.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-1-2-6",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4AGT2gNmIrtaS7A8I0XrAT7rlPHHytE-WePB0GLbLGg&s"
+    },
+    "RC-BRN-012": {
+        "nombre": "Bloque Rectangulo Negro 1x2",
+        "descripcion": "Bloque básico de dos pivotes; la unidad estándar para levantar los muros laterales del casco.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "1-1-3-7",
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_740448-MLM82956322155_032025-O.webp"
+    },
+    "RC-BLN-014": {
+        "nombre": "Bloque Largo Negro 1x4",
+        "descripcion": "Bloque de longitud media; excelente como conector estructural en las paredes del barco.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "1-1-3-8",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/32/69691.webp"
+    },
+    "RC-LRG-022": {
+        "nombre": "Ladrillo Redondo Gris 2x2",
+        "descripcion": "Cilindro gris que suele usarse para las bases de las chimeneas, escotillas circulares o maquinaria de cubierta.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-1-3-9",
+        "foto": "https://m.media-amazon.com/images/I/21l+LGDwYLL._SS200_.jpg"
+    },
+    "RC-BLN-013": {
+        "nombre": "Bloque Largo Negro 1x3",
+        "descripcion": "Bloque intermedio de una hilera; cubre espacios complicados en el diseño del casco.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-2-1-10",
+        "foto": "https://http2.mlstatic.com/D_Q_NP_922606-CBT81046152842_122024-O.webp"
+    },
+    "RC-CBC-023": {
+        "nombre": "Bloque Rectangular Negro 2x3",
+        "descripcion": "Bloque grueso de doble fila; aporta peso y volumen al ensamblaje interno.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-2-1-11",
+        "foto": "https://shop.leggodt.nl/wp-content/uploads/200056881011.jpeg"
+    },
+    "RC-BRR-002": {
+        "nombre": "Bloque Rectangular Rojo 1x2",
+        "descripcion": "Bloque pequeño de una hilera; define los detalles y la escala en la línea de flotación roja.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "1-2-1-12",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFBhex_SyhjaQiYgZpWPdLvdfYhMwzzIv6vYiEega_MbWSEzSmP3l8iGM&s=10"
+    },
+    "RC-BCN-011": {
+        "nombre": "Bloque Cuadrado Negro 1x1",
+        "descripcion": "Mini cubo negro; perfecto para esquinas precisas o detalles milimétricos del casco.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "1-2-2-13",
+        "foto": "https://i5.walmartimages.com/asr/2ab3d85f-3d89-46ae-bcad-8b8056eb92f6.15a461fb73b23a98a9527182dcaa1a50.jpeg"
+    },
+    "RC-BCN-022": {
+        "nombre": "Bloque Cuadrado Negro 2x2",
+        "descripcion": "Bloque robusto de cuatro pivotes; funciona como pilar de soporte interno.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "1-2-2-14",
+        "foto": "https://m.media-amazon.com/images/I/21WZY2eWPFL._AC_UF350,350_QL50_.jpg"
+    },
+    "RC-BRN-026": {
+        "nombre": "Bloque Rectangular Negro 2x6",
+        "descripcion": "Bloque ancho y largo; ideal para conectar secciones pesadas de la base del navío.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 1,
+        "unidad": "Pza",
+        "ubicacion": "1-2-2-15",
+        "foto": "https://m.media-amazon.com/images/I/41xUOYMywUL._AC_UF894,1000_QL80_.jpg"
+    },
+    "RC-PCC-010": {
+        "nombre": "Placa Cuadrada Café 10x10",
+        "descripcion": "Base grande y muy delgada; representa el suelo o superficie principal de una de las cubiertas de madera.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "1-2-3-16",
+        "foto": "https://fbi.cults3d.com/uploaders/15098687/illustration-file/26e7f2af-3805-4b0d-af66-5264ff3e73c9/9735a8cb8db1653a032130045f9a51f0.png"
+    },
+    "RC-BRC-024": {
+        "nombre": "Baldosa Rectangular Café 2x4",
+        "descripcion": "Placa delgada y completamente lisa; sirve para dar un acabado limpio y estético al piso de madera.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-2-3-17",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG18eHa3U-7XzL4SPEVd9EDSV0AmKGVi11WPv1jvT5-g&s"
+    },
+    "RC-BCC-011": {
+        "nombre": "Bloque Cuadrado Café 1x1",
+        "descripcion": "Pequeño cubo de color café; se usa para postes de madera o detalles en los niveles superiores.",
+        "categoria": "Repuestos comunes",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-2-3-18",
+        "foto": "https://m.media-amazon.com/images/I/61tRCkIngxL._AC_UF894,1000_QL80_.jpg"
+    },
+    "RE-PRG-022": {
+        "nombre": "Placa con Rotula  Gris 2x2 ",
+        "descripcion": "Pieza mecánica delgada con un socket hembra; permite crear uniones articuladas o con movimiento.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "1-2-1-19",
+        "foto": "https://http2.mlstatic.com/D_Q_NP_2X_889853-CBT106118997026_022026-P.webp"
+    },
+    "RE-BG-014": {
+        "nombre": "Baldosa Gris 1x4",
+        "descripcion": "Tira delgada y lisa de color gris; ideal para simular pasarelas técnicas o rejillas metálicas.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-3-1-21",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6q274f_bjcE1Z5iWgZpg5mpR-3hJwWDzz7rfvqmQARw&s"
+    },
+    "RE-BG-012": {
+        "nombre": "Baldosa Gris 1x2",
+        "descripcion": "Pequeña placa lisa gris; acabado estético para zonas de maquinaria.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-3-2-22",
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_621485-CBT92287719484_092025-O.webp"
+    },
+    "RE-BN-014": {
+        "nombre": "Baldosa Negra 1x4 ",
+        "descripcion": "Tira delgada y lisa negra; se coloca en los bordes superiores expuestos del casco para ocultar los pivotes.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "1-3-2-23",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Skhv2RNN3m20ZzHIpTNE0oincCmJz3CkZyHnFSGViyWNjcY-uzm15VI&s=10"
+    },
+    "RE-BN-013": {
+        "nombre": "Baldosa Negra 1x3",
+        "descripcion": "Remate liso negro de longitud intermedia para acabados limpios.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "2-3-2-24",
+        "foto": "https://i.ebayimg.com/images/g/9uUAAOSwbT5kvQ-O/s-l400.jpg"
+    },
+    "RE-BRN-012": {
+        "nombre": "Baldosa Rectangular Negra 1x2",
+        "descripcion": "Pequeño rectángulo liso negro para cubrir pivotes en el casco.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "2-3-3-25",
+        "foto": "https://tecnoabrasivosdelnorte.com/2096-large_default/respaldo-tole-block-1x2-2-3x1-2.jpg"
+    },
+    "RE-BCN-011": {
+        "nombre": "Baldosa Cuadrada Negra 1x1",
+        "descripcion": "El remate plano y liso más pequeño en color negro.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "2-3-3-26",
+        "foto": "https://img.joomcdn.net/3de86e13eb2db8131b25a02e86ade5a6d8f93d60_original.jpeg"
+    },
+    "RES-BRC-028": {
+        "nombre": "Bloque Rectangular Café 2x8",
+        "descripcion": "Gran bloque de doble fila; funciona como la base estructural para las cubiertas superiores de madera.",
+        "categoria": "Repuestos específicos",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "2-4-1-27",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtWnMluh23EemTVPIhXhIdx8DOBML3f6i_yDko27fBaggk1NPQFmmvmks&s=10"
+    },
+    "RES-BEC-122": {
+        "nombre": "Bloque Escuadra Café 1x2x2",
+        "descripcion": "Pieza angular en forma de 'L' alta; se usa para reforzar las esquinas de los camarotes o terrazas de madera.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "2-4-1-28",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLqTILItidtu9IA0i1KSZKCfr_Hhzuz22vctNEeXY0ag&s"
+    },
+    "RES-BPC-012": {
+        "nombre": "Bloque Plate Café 1x2",
+        "descripcion": "Placa muy delgada con pivotes; sirve para ajustar alturas milimétricas en los niveles de madera.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "2-4-1-29",
+        "foto": "https://tshop.r10s.jp/diablock/cabinet/nbp/100/4972825232026.jpg?fitin=720%3A720"
+    },
+    "RES-BCC-022": {
+        "nombre": "Bloque Cuadrado Café 2x2",
+        "descripcion": "Bloque estándar de soporte para dar elevación a las estructuras de la cubierta.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "2-4-2-30",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_detail/uploads/images/product/10/20105.webp"
+    },
+    "RES-BAC-016": {
+        "nombre": "Bloque Alargado Café 1x6",
+        "descripcion": "Bloque de una sola fila; delimita los bordes o pasillos de las secciones de madera.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "2-4-2-31",
+        "foto": "https://m.media-amazon.com/images/I/71u95m5iKZL.jpg"
+    },
+    "RES-BAC-014": {
+        "nombre": "Baldosa Alargada Café 1x4",
+        "descripcion": "Tira delgada y lisa; excelente para simular el entablado continuo de la cubierta del barco.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "2-4-2-32",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_detail/uploads/images/product/6/11297.webp"
+    },
+    "RES-BRC-012": {
+        "nombre": "Bloque Rectangular Café 1x2",
+        "descripcion": "Unidad básica de una fila para levantar las paredes interiores de los camarotes.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "2-4-3-33",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRFyAPpPvIcm74V_COgsSYh1BZSJ97Ng36fEbxMCHzDA&s"
+    },
+    "RES-BRC-14": {
+        "nombre": "Bloque Rectangular Cafe 1x4",
+        "descripcion": " Bloque de una fila para dar continuidad a las paredes de la cubierta.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "2-4-3-34",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3-hZbV7nLYRYfH6NsLN8J2xyyynrO6SC1rVQ2Sr_BBg&s"
+    },
+    "RES-BRC-024": {
+        "nombre": "Bloque Rectangular Café 2x4",
+        "descripcion": "Ladrillo grueso de madera; aporta volumen y soporte a las cubiertas medias.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "2-4-3-35",
+        "foto": "https://m.media-amazon.com/images/I/51raSlTKG6L.jpg"
+    },
+    "RES-BCC-011": {
+        "nombre": "Baldosa CuadradaCafe 1x1 ",
+        "descripcion": "El remate plano y liso más pequeño para el suelo de madera..",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 1,
+        "unidad": "Pza",
+        "ubicacion": "2-5-1-36",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaVRNPMomuRg313bpBuKdj2UWPniqgSy5LeTe4vQ-_Qw&s"
+    },
+    "RES-BRC-013": {
+        "nombre": "Bloque Rectangular Café 1x3",
+        "descripcion": "Bloque intermedio de una fila para ajustar el diseño de los camarotes de madera.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "2-5-1-38",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUyMXjPaQIkrMC4gmHZrE9U0ojFcR0D3ijwuWmFowWaA&s"
+    },
+    "RES-BRN-028": {
+        "nombre": "Bloque Rectangular Negro 2x8",
+        "descripcion": "El bloque negro de doble fila más grande; clave para la cimentación y resistencia de todo el modelo.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "2-5-2-39",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/1/579.webp"
+    },
+    "RES-BRR-018": {
+        "nombre": "Bloque Rectangular Rojo 1x8",
+        "descripcion": "Bloque largo de una fila; marca la línea de diseño roja en la parte más baja del barco.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 1,
+        "unidad": "Pza",
+        "ubicacion": "2-5-2-40",
+        "foto": "https://m.media-amazon.com/images/I/71gNvNfR0JL.jpg"
+    },
+    "RES-BCT-022": {
+        "nombre": "Bloque Cuadrado Transparente 2x2",
+        "descripcion": "Bloque cúbico cristalino; se usa como soporte invisible para exhibición o efectos de agua/hielo.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "2-5-2-41",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPvNNvhOU0_Mz9_0jZQ5D2mW1lTrupZkt4S4Lad8-wEhChg5j0Ommq_03H&s=10"
+    },
+    "RES-BRT-024": {
+        "nombre": "Bloque Rectangular Transparente 2x4",
+        "descripcion": "Bloque grueso traslúcido; ideal para construir la base del mar o bloques de hielo alrededor del barco.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "2-5-3-42",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtLA-BdEh66Z_KPvPsZoTbk-SPjpSA_C1BDEaGDxH4QtGrqc6mHK2UXA4&s=10"
+    },
+    "RES-BRR-016": {
+        "nombre": "Bloque Rectangular Rojo 1x6",
+        "descripcion": "Bloque largo de una fila para armar los costados del casco inferior rojo.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "2-5-3-43",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVSUVC9A4Lejv31YYI0crpvlBMTknW2C_5IY-PxtugYw&s"
+    },
+    "RES-BCRT-011": {
+        "nombre": "Bloque Cuadrado Rojo Transparente 1x1",
+        "descripcion": "Pequeño cubo traslúcido rojo; suele representar luces de navegación o señalización del barco.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "3-5-3-44",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsJYq82J--7EAK4Sp1bhRUaTjL-oaTDyDDsSgc_shMasybt0at4_wKiBLz&s=10"
+    },
+    "RES-BRT-012": {
+        "nombre": "Bloque Rectangular Tranparente 1x2",
+        "descripcion": "Bloque traslúcido básico; simula filas de ventanas de los camarotes o agua en movimiento.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-6-1-45",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/1/384.webp"
+    },
+    "RES-VC-013": {
+        "nombre": "Vela Café 1x3",
+        "descripcion": "Pieza vertical delgada con forma de mástil; se usa para las antenas o los postes de telecomunicación del navío.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-6-1-46",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_detail/uploads/images/product/51/125313.webp"
+    },
+    "RES-BRR-024": {
+        "nombre": "Bloque Rectangular Rojo 2x4 ",
+        "descripcion": "Ladrillo rojo grueso de doble fila; una pieza central para el armazón de la quilla.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "3-6-1-47",
+        "foto": "https://m.media-amazon.com/images/I/51QDy3dtZGL._AC_UF894,1000_QL80_.jpg"
+    },
+    "RES-BRT-013": {
+        "nombre": "Bloque Rectangular Transparente 1x3",
+        "descripcion": " Bloque traslúcido de una fila; sirve para ventanas continuas o efectos cristalinos.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-6-2-48",
+        "foto": "https://img.kwcdn.com/product/open/2023-02-08/1675844807173-87edf102cb694ae8bd1095abeeb47646-goods.jpeg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp"
+    },
+    "RES-BRR-026": {
+        "nombre": "Bloque Rectangular Rojo 2x6 ",
+        "descripcion": "Bloque ancho y fuerte para dar estabilidad al fondo del casco.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-6-2-49",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCuHrUzO_9qJRLY5T8f7uOT2UkwoQaj9zBFol17KjYBZNaWG6hB7eak1c&s=10"
+    },
+    "RES-BRT-014": {
+        "nombre": "Baldosa Rectangular Transparente 1x4",
+        "descripcion": "Tira delgada y lisa traslúcida; da un acabado reflectante como el cristal o la superficie del agua.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-6-2-50",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx8ChaEnQMW8c5SS_lkIq3qsKCCxxAbF_marGD-7i4A642JdknTP5X2mA&s=10"
+    },
+    "RES-BCT-011": {
+        "nombre": "Baldosa Cuadrada Transparente 1x1 ",
+        "descripcion": "Remate plano y liso transparente para pequeños tragaluces.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "3-6-3-51",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_block/uploads/images/product/12/22521.webp"
+    },
+    "RES-BCT-111": {
+        "nombre": "Bloque Cuadrado Transparente 1x1",
+        "descripcion": " Pequeño cubo cristalino para ventanas individuales o bloques de hielo miniatura.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "3-6-3-53",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxguhgYrzmkVKLoLXMwpN2v_sY9OFc_kI2rUtcDcDOkg&s"
+    },
+    "RES-BPT-012": {
+        "nombre": "Bloque Plate Transparente 1x2",
+        "descripcion": " Placa delgada con pivotes traslúcida; ajusta la altura de las ventanas sin tapar la luz.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-7-1-54",
+        "foto": "https://m.media-amazon.com/images/I/21obLuVaXCL._AC_UF350,350_QL80_.jpg"
+    },
+    "RES-LRT-011": {
+        "nombre": "Ladrillo Redondo Transparente 1x1 ",
+        "descripcion": "Mini cilindro cristalino; funciona como soporte invisible o linternas de iluminación.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "3-7-1-55",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhkj9FryhgNA8_puc1yITT1XNsnhYVLarp3ycebha2SA&s"
+    },
+    "RES-BRB-014": {
+        "nombre": "Baldosa Rectangular Blanco 1x4",
+        "descripcion": "Tira delgada y lisa blanca; ideal para el acabado superior de las barandillas y pasillos de primera clase.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "3-7-1-56",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPO5rL-RhOrOG0rQmVG4GsYAEk6lSoBiRQg5MdvppV6DVhI2lx55fy2-dd&s=10"
+    },
+    "RES-BCB-011": {
+        "nombre": "Baldosa Cuadrada Blanco 1x1",
+        "descripcion": "Remate plano y liso blanco para los techos de la superestructura.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "3-7-2-57",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_detail/uploads/images/product/3/4303.webp"
+    },
+    "RES-BRB-012": {
+        "nombre": "Baldosa Rectangular Blanca 1x2",
+        "descripcion": "Pequeño rectángulo liso blanco para cubrir los pivotes en las terrazas superiores.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-7-2-58",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHJJ0nCU2So1tg7THCLBb4U9eJNnamk6fvvhqOVSVL1Q&s"
+    },
+    "MA-BRB-013": {
+        "nombre": "Baldosa Rectangular Blanca 1x3",
+        "descripcion": "Remate liso blanco intermedio para dar continuidad estética.",
+        "categoria": "Repuestos estandarizados",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-7-2-59",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy2e4Gg_T00M4MPkYO9WWGa0hUX_qxdeWzwSKVGLsDdg&s"
+    },
+    "MA-BCB-011": {
+        "nombre": "Bloque Cuadrado Blanco 1x1 ",
+        "descripcion": " Mini cubo blanco; define pilares delgados o esquinas en la zona de camarotes.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "3-7-3-60",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJLLWKQ-cyROUoh3Oaf_Bfq8YaSFhdbUNeYgTsv8DWQ&s"
+    },
+    "MA-LCB-011": {
+        "nombre": "Ladrillo Circular Blanco 1x1",
+        "descripcion": "Pequeño cilindro blanco; representa columnas de soporte de las cubiertas o conductos de ventilación.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "3-7-3-61",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMRgpoMu37AO3tLj2J53P_cap70T5bVMGPr1_t4J5nYg&s"
+    },
+    "MA-BCG-011": {
+        "nombre": "Baldosa Cuadrada Gris 1x1 ",
+        "descripcion": "Pequeño remate plano y liso de color gris metálico.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "3-7-3-62",
+        "foto": "https://cdn.toypro.com/media/cache/tp_product_detail/uploads/images/product/22/47689.webp"
+    },
+    "MA-BRB-024": {
+        "nombre": "Bloque Rectangular Blanco 2x4",
+        "descripcion": "Ladrillo grueso blanco de doble fila; fundamental para dar volumen al puente de mando y cubiertas altas.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "3-8-1-63",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeeKTc8isd2EIXiReFqC80rYpv9uGtPJ2Cc0RM4gfoPA&s"
+    },
+    "MA-BEB-122": {
+        "nombre": "Bloque Escuadra Blanco 1x2x2",
+        "descripcion": "Pieza angular en 'L' alta; refuerza las esquinas exteriores de los camarotes blancos de primera clase.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-8-1-64",
+        "foto": "https://i.ebayimg.com/images/g/aD0AAOSwPgthTOUJ/s-l1200.jpg"
+    },
+    "MA-BRB-003": {
+        "nombre": "Bloque Rectangular Blanco 1x3",
+        "descripcion": "Bloque de una fila intermedio para ajustar las paredes de la superestructura.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "4-8-1-65",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMFcUyFfvMTNy4dJsT9owJXYZ4BJ8KLJ62LxDxaJhyqg&s"
+    },
+    "MA-BCB-022": {
+        "nombre": "Bloque Cuadrado Blanco 2x2",
+        "descripcion": "Bloque de soporte cuadrado para los núcleos interiores de los niveles superiores.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "4-8-2-66",
+        "foto": "https://m.media-amazon.com/images/I/41+hlDHAg6L.jpg"
+    },
+    "MA-BRC-023": {
+        "nombre": "Bloque Rectangular Cafe 2x3",
+        "descripcion": " Bloque ancho de madera para levantar plataformas de mando o niveles intermedios.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 5,
+        "unidad": "Pza",
+        "ubicacion": "4-8-2-67",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7tkWlaJ6OFiN00B4-DJRB2fffmJZCD5EFl0t9LM_H1551IViU0BpTBmd9&s=10"
+    },
+    "MA-BRB-012": {
+        "nombre": "Bloque Rectangular Blanco 1x2",
+        "descripcion": "Bloque básico de una fila; la unidad estándar para construir los muros blancos de los camarotes.",
+        "categoria": "Materiales de apoyo",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "4-8-2-68",
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_794507-MLM52432357115_112022-O.webp"
+    },
+    "HER-BRB-014": {
+        "nombre": "Bloque Rectangular Blanco 1x4",
+        "descripcion": "Bloque alargado blanco; agiliza la construcción de las paredes laterales de la superestructura.",
+        "categoria": "Herramientas",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "4-8-3-69",
+        "foto": "https://m.media-amazon.com/images/I/21IJfX8EuCL._AC_UF894,1000_QL80_.jpg"
+    },
+    "HER-BRB-016": {
+        "nombre": " Bloque Rectangular Blanco 1x6",
+        "descripcion": "Un bloque inusual de gran anchura (3x4 pivotes); sirve como plataforma de soporte interior para los pisos superiores.",
+        "categoria": "Herramientas",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "4-8-3-70",
+        "foto": "https://m.media-amazon.com/images/I/21IJfX8EuCL._AC_UF894,1000_QL80_.jpg"
+    },
+    "HER-BRB-023": {
+        "nombre": "Bloque Rectangular Blanco 2x3",
+        "descripcion": "Bloque grueso de doble fila para dar firmeza a las divisiones internas blancas.",
+        "categoria": "Herramientas",
+        "cantidad": 1,
+        "unidad": "Pza",
+        "ubicacion": "4-8-3-71",
+        "foto": "https://i.ebayimg.com/images/g/MXwAAOSw4NxiYYNW/s-l400.jpg"
+    },
+    "HER-BRB-106": {
+        "nombre": "Bloque Rectangular Blanco 1x6",
+        "descripcion": "Bloque largo de una fila; ideal para los pasillos exteriores rectos de la zona de botes.",
+        "categoria": "Herramientas",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-1-72",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6s2a0UWmgHYXFX3PICll5di3cWhPACJKVV4-VV686dg&s"
+    },
+    "RFR-BCN-022": {
+        "nombre": "Bloque Cuadrado Negro 2x2",
+        "descripcion": "Bloque robusto de cuatro pivotes; refuerzo de carga interna del casco.",
+        "categoria": "Herramientas",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "4-9-1-73",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHUaWMN4rVfPuR1JHVPHrX4DcXM8DTnZJoe2AGX8PNCQ&s"
+    },
+    "RFR-BCA-22": {
+        "nombre": "Bloque Cuadrado Azul 2x2",
+        "descripcion": "Bloque de soporte interno o pieza base para simular el fondo oceánico profundo.",
+        "categoria": "Refacciones reparables",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-1-74",
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_945232-CBT92986808301_092025-O.webp"
+    },
+    "RFR-BRD-23": {
+        "nombre": "Bloque Rectangular Dorado 2x3",
+        "descripcion": " Bloque grueso de color oro metálico; ideal para moldear las hélices del Titanic o detalles de lujo.",
+        "categoria": "Refacciones reparables",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "4-9-2-75",
+        "foto": "https://m.media-amazon.com/images/I/31Qv85+kjPL._AC_UF894,1000_QL80_.jpg"
+    },
+    "RFR-BCD-202": {
+        "nombre": "Bloque Cuadrado Dorado 2x2",
+        "descripcion": "Bloque cuadrado dorado; funciona como el núcleo o conector de los ejes de las hélices traseras.",
+        "categoria": "Refacciones reparables",
+        "cantidad": 2,
+        "unidad": "Pza",
+        "ubicacion": "4-9-2-76",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjfchrBQxzFiwAJFdx0r3RpyBtKi8Cc39DyPz634_3JA&s"
+    },
+    "RFR-BRM-012": {
+        "nombre": "Bloque Rectangular Marron 1x2",
+        "descripcion": "Variante en tono marrón oscuro para contrastes específicos en las áreas de madera o carga.",
+        "categoria": "Refacciones reparables",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-2-77",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQghTy-xfPuXAWkCOjssPSUeTGPIJa1nt1ESBgpF4wrw&s"
+    },
+    "EPP-JPT-23": {
+        "nombre": "Jafas Protectoras Transparentes ",
+        "descripcion": "EPP de policarbonato; protege la vista contra partículas o accidentes durante el manejo de materiales.",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-78",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9W-S_OvmAGlfdGTI3torc0i2c36tdFXZLIBk-dN460A&s"
+    },
+    "EPP-CPA-050": {
+        "nombre": "Casco Proteccion Amarillo",
+        "descripcion": "Equipo de seguridad industrial para proteger la cabeza contra impactos ",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-79",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZuV6EE8kEwMhcM0uTI42A-iLZ6KoNIjzPjdyb-zQ2lA&s"
+    },
+    "EPP-CPA-5": {
+        "nombre": "Casco Proteccion Amarillo",
+        "descripcion": "Equipo de seguridad industrial para proteger la cabeza contra impactos ",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-79",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZuV6EE8kEwMhcM0uTI42A-iLZ6KoNIjzPjdyb-zQ2lA&s"
+    },
+    "EPP-CPA-500": {
+        "nombre": "Casco Proteccion Amarillo",
+        "descripcion": "Equipo de seguridad industrial para proteger la cabeza contra impactos ",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-79",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZuV6EE8kEwMhcM0uTI42A-iLZ6KoNIjzPjdyb-zQ2lA&s"
+    },
+    "EPP-GNN-005": {
+        "nombre": "Guantes Nylon Negros ",
+        "descripcion": " Guantes desechables de alta resistencia; protegen y cuidan tus manos ",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 4,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-80",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_Q_GKKtx60GVogckKgHgwoLL3HEEDPwmUBrh6WaLSow&s"
+    },
+    "EPP-CSA-005": {
+        "nombre": "Chaleco de Seguridad Anaranjado",
+        "descripcion": "Prenda de alta visibilidad con reflejantes ",
+        "categoria": "Equipos de protección personal",
+        "cantidad": 3,
+        "unidad": "Pza",
+        "ubicacion": "4-9-3-81",
+        "foto": "https://http2.mlstatic.com/D_NQ_NP_989373-MLM98770127382_112025-O.webp"
+    }
+}

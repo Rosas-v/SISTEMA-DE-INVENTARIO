@@ -1,0 +1,452 @@
+[
+    {
+        "Fecha": "2026-07-20 12:40:39",
+        "SKU": "RC-BRB-028",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-20 12:43:07",
+        "SKU": "RC-BRN-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 5
+    },
+    {
+        "Fecha": "2026-07-20 12:44:59",
+        "SKU": "RC-BLN-014",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 11:11:06",
+        "SKU": "RC-LRG-022",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:13:59",
+        "SKU": "RC-BLN-013",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:16:33",
+        "SKU": "RC-CBC-023",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:17:53",
+        "SKU": "RC-BRR-002",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 11:19:15",
+        "SKU": "RC-BCN-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 11:20:53",
+        "SKU": "RC-BCN-022",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 11:22:22",
+        "SKU": "RC-BRN-026",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 1
+    },
+    {
+        "Fecha": "2026-07-21 11:26:12",
+        "SKU": "RC-PCC-010",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 11:48:31",
+        "SKU": "RC-BRC-024",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:50:08",
+        "SKU": "RC-BCC-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:51:54",
+        "SKU": "RE-PRG-022",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 11:54:45",
+        "SKU": "RE-BG-014",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:55:54",
+        "SKU": "RE-BG-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:56:59",
+        "SKU": "RE-BN-014",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:58:20",
+        "SKU": "RE-BN-013",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 11:59:49",
+        "SKU": "RE-BRN-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:15:46",
+        "SKU": "RE-BCN-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 12:22:03",
+        "SKU": "RES-BRC-028",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:25:28",
+        "SKU": "RES-BEC-122",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:26:41",
+        "SKU": "RES-BPC-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:27:40",
+        "SKU": "RES-BCC-022",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:28:52",
+        "SKU": "RES-BAC-016",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 12:33:50",
+        "SKU": "RES-BAC-014",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 12:34:53",
+        "SKU": "RES-BRC-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 12:36:02",
+        "SKU": "RES-BRC-14",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:37:38",
+        "SKU": "RES-BRC-024",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:39:52",
+        "SKU": "RES-BCC-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 1
+    },
+    {
+        "Fecha": "2026-07-21 12:42:54",
+        "SKU": "RES-BRC-013",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 12:43:58",
+        "SKU": "RES-BRN-028",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 12:45:07",
+        "SKU": "RES-BRR-018",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 1
+    },
+    {
+        "Fecha": "2026-07-21 12:46:04",
+        "SKU": "RES-BCT-022",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 12:47:03",
+        "SKU": "RES-BRT-024",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 12:50:27",
+        "SKU": "RES-BRR-016",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 12:52:43",
+        "SKU": "RES-BCRT-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 12:53:53",
+        "SKU": "RES-BRT-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 12:57:30",
+        "SKU": "RES-VC-013",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 13:55:21",
+        "SKU": "RES-BRR-024",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 13:56:19",
+        "SKU": "RES-BRT-013",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:01:35",
+        "SKU": "RES-BRR-026",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:02:51",
+        "SKU": "RES-BRT-014",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:04:35",
+        "SKU": "RES-BCT-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 14:10:16",
+        "SKU": "RES-BCT-111",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 14:12:43",
+        "SKU": "RES-BPT-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:18:17",
+        "SKU": "RES-LRT-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 14:19:00",
+        "SKU": "RES-BRB-014",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 5
+    },
+    {
+        "Fecha": "2026-07-21 14:19:58",
+        "SKU": "RES-BCB-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:20:51",
+        "SKU": "RES-BRB-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:21:39",
+        "SKU": "MA-BRB-013",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:22:48",
+        "SKU": "MA-BCB-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 5
+    },
+    {
+        "Fecha": "2026-07-21 14:23:54",
+        "SKU": "MA-LCB-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 14:27:12",
+        "SKU": "MA-BCG-011",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:28:03",
+        "SKU": "MA-BRB-024",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:29:31",
+        "SKU": "MA-BEB-122",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:30:37",
+        "SKU": "MA-BRB-003",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 5
+    },
+    {
+        "Fecha": "2026-07-21 14:32:21",
+        "SKU": "MA-BCB-022",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:33:29",
+        "SKU": "MA-BRC-023",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 5
+    },
+    {
+        "Fecha": "2026-07-21 14:34:37",
+        "SKU": "MA-BRB-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:38:04",
+        "SKU": "HER-BRB-014",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:39:40",
+        "SKU": "HER-BRB-016",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 14:40:28",
+        "SKU": "HER-BRB-023",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 1
+    },
+    {
+        "Fecha": "2026-07-21 14:44:58",
+        "SKU": "HER-BRB-106",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:45:44",
+        "SKU": "RFR-BCN-022",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:47:01",
+        "SKU": "RFR-BCA-22",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:49:56",
+        "SKU": "RFR-BRD-23",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 14:50:57",
+        "SKU": "RFR-BCD-202",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 2
+    },
+    {
+        "Fecha": "2026-07-21 14:52:19",
+        "SKU": "RFR-BRM-012",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:53:15",
+        "SKU": "EPP-JPT-23",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    },
+    {
+        "Fecha": "2026-07-21 14:54:26",
+        "SKU": "EPP-CPA-050",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:54:37",
+        "SKU": "EPP-CPA-5",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:54:43",
+        "SKU": "EPP-CPA-500",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:55:40",
+        "SKU": "EPP-GNN-005",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 4
+    },
+    {
+        "Fecha": "2026-07-21 14:56:54",
+        "SKU": "EPP-CSA-005",
+        "Tipo": "Alta de Producto",
+        "Cantidad": 3
+    }
+]
